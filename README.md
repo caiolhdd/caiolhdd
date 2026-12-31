@@ -1,6 +1,6 @@
-<a href="https://www.caio.app.br"><img src="faixa.png" width="100%" alt="Caio Gomes. I develop business software, connect it to existing tools, and train the teams who use it. Full stack developer in Rio de Janeiro (UTC-3) or remote. TypeScript, React, PHP, PostgreSQL. Fluent English."></a>
+<a href="https://www.caio.app.br"><picture><source media="(max-width: 767px)" srcset="faixa-celular.png"><img src="faixa.png" width="100%" alt="Caio Gomes. I develop business software, connect it to existing tools, and train the teams who use it. Full stack developer in Rio de Janeiro (UTC-3) or remote. TypeScript, React, PHP, PostgreSQL. Fluent English."></picture></a>
 
-I am seeking a position as a **Forward Deployed Engineer** (rolling out systems alongside clients), in **implementation**, or as a **full stack developer**. I am based in Rio de Janeiro and can work remotely.
+I am a full stack developer, fluent in English, seeking a position as a **Forward Deployed Engineer** (rolling out systems alongside clients), in **implementation**, or in **full stack development**, in Rio de Janeiro (UTC-3) or remotely.
 
 **[See my website](https://www.caio.app.br)** · [Download my CV](https://www.caio.app.br/curriculo/Caio-Gomes-CV-English.pdf) · [LinkedIn](https://www.linkedin.com/in/caiogomes0) · [caio.gomes10x@gmail.com](mailto:caio.gomes10x@gmail.com) · [Em português](https://www.caio.app.br/pt)
 
