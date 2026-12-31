@@ -1,36 +1,33 @@
-# Oi, eu sou o Caio Gomes
+# Hi, I'm Caio Gomes
 
-Crio sites, sistemas e skills de IA para negócios.
+Full stack developer in Rio de Janeiro. I build the system, roll it out at the client and train the people who will use it.
 
-**[Veja meu site](https://caio-beige.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/caiogomes0)
+I'm the main developer of [INUGG](https://inugg.com.br), a people management system integrated with time clock software. The code is private.
 
-## O que eu faço
+**[Website](https://www.caio.app.br)** · [LinkedIn](https://www.linkedin.com/in/caiogomes0) · [caio.gomes10x@gmail.com](mailto:caio.gomes10x@gmail.com)
 
-- **Sistemas:** ponto eletrônico, NR-1 e controle de estoque.
-- **Integrações e automação:** ligo os programas que a empresa já usa, para o dado entrar uma vez só.
-- **Sites:** páginas e catálogos com pedido pelo WhatsApp.
-- **Skills de IA:** instruções prontas para o Claude e outros agentes criarem material de venda.
+## Projects
 
-## Projetos
-
-| Projeto | O que é | Feito com |
+| Project | What it is | Look at |
 | --- | --- | --- |
-| [**skills**](https://github.com/caiolhdd/skills) | Onze skills em português para criar carrossel, reels, orçamento e contrato | JavaScript, Python |
-| [**Caio**](https://github.com/caiolhdd/Caio) | Meu site, com cenas que acompanham a rolagem | React, TypeScript, Tailwind CSS |
-| [**MOBYZE**](https://github.com/caiolhdd/MOBYZE) | Site da Mobyze e catálogo de aparelhos com busca, filtros e comparação | React, TypeScript, Playwright |
-| [**ESTOQUE**](https://github.com/caiolhdd/ESTOQUE) | Controle de estoque com entradas, saídas e alerta de estoque mínimo | Java, Spring Boot, PostgreSQL |
+| [**skills**](https://github.com/caiolhdd/skills) | Eleven AI skills for Claude and other agents: quotes, contracts, carousels and videos | The [16 test cases](https://github.com/caiolhdd/skills/tree/main/evals), such as never inventing a price |
+| [**ESTOQUE**](https://github.com/caiolhdd/ESTOQUE) | Inventory management in Java, Spring Boot and PostgreSQL | The test with 20 withdrawals at once and only 5 units in stock |
+| [**MOBYZE**](https://github.com/caiolhdd/MOBYZE) | Mobyze website and a phone catalogue with search, filters and comparison, in React and TypeScript | Two sites in one deploy, each loading only its own code |
+| [**Caio**](https://github.com/caiolhdd/Caio) | My website, in React and TypeScript | Pages that can be read without JavaScript |
 
-## Experimente as skills
+## What I work with
 
-No Claude Code:
+- **Front end:** TypeScript, React, Next.js, Vue.js, Tailwind CSS
+- **Back end:** PHP, Java, Spring Boot, Python, REST APIs
+- **Data:** PostgreSQL, MySQL, Supabase
+- **AI:** agent skills, evals, Claude Code, Codex
+- **Testing and delivery:** Playwright, Vitest, JUnit 5, Testcontainers, GitHub Actions, Linux
+
+## Try the skills
 
 ```bash
 claude plugin marketplace add caiolhdd/skills
 claude plugin install skills-do-caio@caio
 ```
 
-Usa o Claude no navegador ou no celular? [Veja como instalar](https://github.com/caiolhdd/skills#comece-em-1-minuto).
-
-## Contato
-
-Quer um site, um sistema ou uma automação? [Fale comigo pelo meu site](https://caio-beige.vercel.app).
+*Fala português? [Veja meu site](https://www.caio.app.br) ou me chame no [LinkedIn](https://www.linkedin.com/in/caiogomes0).*
